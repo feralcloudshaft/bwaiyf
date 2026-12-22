@@ -1,0 +1,23 @@
+{
+	"extends": "../../../tsconfig.base.json",
+	"compilerOptions": {
+		"composite": true,
+		"noEmit": true,
+		"isolatedDeclarations": false,
+		"allowImportingTsExtensions": true,
+		"types": ["node"],
+		// See ../tsconfig.json for why.
+		"skipLibCheck": true,
+		"paths": {
+			"@bchconnect/core": ["../../core/src/index.ts"],
+			"@bchconnect/test-utils": ["../../test-utils/src/index.ts"]
+		}
+	},
+	"include": [
+		".",
+		"../tools",
+		"../src",
+		"../../core/src",
+		"../../test-utils/src"
+	]
+}

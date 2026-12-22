@@ -1,0 +1,40 @@
+{
+	"$schema": "https://developer.microsoft.com/json-schemas/api-extractor/v7/api-extractor.schema.json",
+	"mainEntryPointFilePath": "<projectFolder>/dist/index.d.ts",
+	"compiler": {
+		"tsconfigFilePath": "<projectFolder>/tsconfig.api.json"
+	},
+	"newlineKind": "lf",
+	"apiReport": {
+		"enabled": true
+	},
+	"docModel": {
+		"enabled": false
+	},
+	"tsdocMetadata": {
+		"enabled": false
+	},
+	"dtsRollup": {
+		"enabled": false
+	},
+	"messages": {
+		"extractorMessageReporting": {
+			"ae-missing-release-tag": {
+				"logLevel": "error"
+			},
+			"ae-undocumented": {
+				"logLevel": "error"
+			},
+			"ae-forgotten-export": {
+				"logLevel": "none",
+				"addToApiReportFile": false
+			}
+		},
+		"tsdocMessageReporting": {
+			"tsdoc-escape-right-brace": { "logLevel": "none" },
+			"tsdoc-escape-greater-than": { "logLevel": "none" },
+			"tsdoc-malformed-inline-tag": { "logLevel": "none" },
+			"tsdoc-malformed-html-name": { "logLevel": "none" }
+		}
+	}
+}

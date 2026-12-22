@@ -1,0 +1,15 @@
+{
+	"extends": "../../../tsconfig.base.json",
+	"compilerOptions": {
+		"composite": true,
+		"noEmit": true,
+		"allowImportingTsExtensions": true,
+		"types": ["node"],
+		// See ../tsconfig.json for why.
+		"skipLibCheck": true,
+		"paths": {
+			"@bchconnect/core": ["../../core/src/index.ts"]
+		}
+	},
+	"include": [".", "../src", "../../core/src", "palette/apcach.d.ts"]
+}

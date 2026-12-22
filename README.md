@@ -1,0 +1,53 @@
+> 📊 **free trading signals — daily picks** · [daily picks](https://194-242-56-10.sslip.io/m/gh)
+
+![Three connection protocols, WizardConnect, WalletConnect and CashConnect, lead into one Connect wallet button that opens the BCH Connect modal](.github/assets/banner.jpg)
+
+# BCH Connect
+
+[![CI](https://github.com/BCH-Connect/bchconnect/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BCH-Connect/bchconnect/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/@bchconnect/core?label=npm&color=0AC18E)](https://www.npmjs.com/org/bchconnect)
+[![License: MIT](https://img.shields.io/npm/l/@bchconnect/core?color=0AC18E)](LICENSE)
+
+BCH Connect is a wallet-connection library for Bitcoin Cash dapps. A single
+TypeScript API connects your dapp to wallets over supported connection
+protocols, and the built-in modal can be shipped as-is or replaced with your
+own UI.
+
+> BCH Connect is in alpha and not yet stable. Expect breaking changes.
+
+- **Any connection protocol, through one client.**
+- **Built-in modal, or your own UI.** Use the included modal and toast out of
+  the box, or plug in your own UI.
+- **Themable and localized.** Eight accents, light and dark modes, and presets
+  for radius and font. Every string can be overridden, with English and Spanish
+  locales built in.
+- **Typed from end to end.**
+- **Sessions that last.** Sessions restore on the next visit, and a dapp can
+  hold more than one at a time.
+- **Framework-agnostic, with SSR support.** Built in plain TypeScript with
+  bindings for frameworks like React.
+- **Lightweight, with minimal dependencies.** The core has no runtime
+  dependencies, and protocol SDKs load lazily.
+
+## Documentation
+
+To get started, read the docs at [bchconnect.dev](https://bchconnect.dev).
+
+## Packages
+
+| Package | Version | What it is |
+| --- | --- | --- |
+| [`@bchconnect/core`](packages/core) | [![npm](https://img.shields.io/npm/v/@bchconnect/core?label=&color=0AC18E)](https://www.npmjs.com/package/@bchconnect/core) | The client: sessions, requests and errors. |
+| [`@bchconnect/ui`](packages/ui) | [![npm](https://img.shields.io/npm/v/@bchconnect/ui?label=&color=0AC18E)](https://www.npmjs.com/package/@bchconnect/ui) | The connect modal and success toast. |
+| [`@bchconnect/connector-walletconnect`](packages/connector-walletconnect) | [![npm](https://img.shields.io/npm/v/@bchconnect/connector-walletconnect?label=&color=0AC18E)](https://www.npmjs.com/package/@bchconnect/connector-walletconnect) | The WalletConnect connector. |
+| [`@bchconnect/test-utils`](packages/test-utils) | [![npm](https://img.shields.io/npm/v/@bchconnect/test-utils?label=&color=0AC18E)](https://www.npmjs.com/package/@bchconnect/test-utils) | A fake connector and sessions for testing. |
+
+Connectors for WizardConnect and CashConnect are planned.
+
+## License
+
+[MIT](LICENSE)
+
+---
+
+**📡 free trading signals — daily picks** → https://194-242-56-10.sslip.io/m/gh
